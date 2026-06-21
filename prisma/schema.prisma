@@ -1,0 +1,155 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Company {
+  id             String   @id @default(cuid())
+  name           String
+  logo           String?
+  address        String
+  phone          String
+  email          String
+  taxRate        Float    @default(5)
+  currency       String   @default("USD")
+  currencySymbol String   @default("$")
+  createdAt      DateTime @default(now())
+  updatedAt      DateTime @updatedAt
+
+  users            User[]
+  projects         Project[]
+  materialPrices   MaterialPrice[]
+  labourRates      LabourRate[]
+  clients          Client[]
+  equipment        Equipment[]
+}
+
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  name      String
+  role      String   @default("estimator")
+  avatar    String?
+  companyId String
+  company   Company  @relation(fields: [companyId], references: [id])
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  projects Project[]
+}
+
+model Client {
+  id        String   @id @default(cuid())
+  name      String
+  phone     String?
+  email     String?
+  address   String?
+  companyId String
+  company   Company  @relation(fields: [companyId], references: [id])
+  projects  Project[]
+  createdAt DateTime @default(now())
+}
+
+model Project {
+  id              String   @id @default(cuid())
+  name            String
+  location        String?
+  status          String   @default("draft")
+  length          Float    @default(10)
+  width           Float    @default(8)
+  floors          Int      @default(1)
+  floorHeight     Float    @default(3)
+  foundationDepth Float    @default(1.2)
+  columnCount     Int      @default(4)
+  columnWidth     Float    @default(0.3)
+  columnDepth     Float    @default(0.3)
+  slabThickness   Float    @default(0.15)
+  roofPitch       Float    @default(15)
+  engineer        String?
+  grandTotal      Float?
+  companyId       String
+  company         Company  @relation(fields: [companyId], references: [id])
+  clientId        String?
+  client          Client?  @relation(fields: [clientId], references: [id])
+  userId          String?
+  user            User?    @relation(fields: [userId], references: [id])
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  estimates EstimatePhase[]
+}
+
+model EstimatePhase {
+  id        String   @id @default(cuid())
+  phase     String
+  week      Int
+  subtotal  Float
+  projectId String
+  project   Project  @relation(fields: [projectId], references: [id], onDelete: Cascade)
+  materials String
+  labour    String
+  createdAt DateTime @default(now())
+}
+
+model MaterialPrice {
+  id        String   @id @default(cuid())
+  name      String
+  unit      String
+  price     Float
+  category  String
+  companyId String
+  company   Company  @relation(fields: [companyId], references: [id])
+  updatedAt DateTime @updatedAt
+
+  @@unique([name, companyId])
+}
+
+model LabourRate {
+  id        String   @id @default(cuid())
+  trade     String
+  rate      Float
+  unit      String   @default("hour")
+  companyId String
+  company   Company  @relation(fields: [companyId], references: [id])
+  updatedAt DateTime @updatedAt
+
+  @@unique([trade, companyId])
+}
+
+model Equipment {
+  id           String  @id @default(cuid())
+  name         String
+  dailyRate    Float
+  companyId    String
+  company      Company @relation(fields: [companyId], references: [id])
+}
+
+model Currency {
+  id     String @id @default(cuid())
+  code   String @unique
+  name   String
+  symbol String
+  rate   Float  @default(1)
+}
+
+model AISettings {
+  id              String  @id @default(cuid())
+  companyId       String  @unique
+  riskAnalysis    Boolean @default(true)
+  pricePrediction Boolean @default(true)
+  model           String  @default("gpt-4")
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  type      String
+  channel   String
+  message   String
+  read      Boolean  @default(false)
+  userId    String
+  createdAt DateTime @default(now())
+}

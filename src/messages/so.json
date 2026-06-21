@@ -1,0 +1,98 @@
+{
+  "app": {
+    "name": "CosteEst",
+    "tagline": "Qiimaynta Dhismaha — Laga bilaabo qodista ilaa dhammaadka"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "projects": "Mashaariicda",
+    "estimates": "Qiimaynta",
+    "reports": "Warbixinnada",
+    "ai": "AI Falanqayn",
+    "admin": "Maamulka",
+    "settings": "Dejinta",
+    "search": "Raadi..."
+  },
+  "phases": {
+    "foundation": "Aasaaska",
+    "columns": "Tiirarka",
+    "beams": "Dhabarka",
+    "slab": "Slab",
+    "walls": "Darbiyada",
+    "roof": "Saqaafka",
+    "plaster": "Daboolka",
+    "electrical": "Korontada",
+    "painting": "Rinjiyeynta",
+    "flooring": "Dabaqa",
+    "finishing": "Dhammaystirka"
+  },
+  "dashboard": {
+    "welcome": "Ku soo dhawoow",
+    "activeProjects": "Mashaariicda Firfircoon",
+    "totalEstimate": "Wadarta Qiimaynta",
+    "thisMonth": "Bishan",
+    "recentProjects": "Mashaariicda Ugu Dambeeyay",
+    "constructionTimeline": "Jadwalka Dhismaha",
+    "quickEstimate": "Qiimayn Degdeg ah"
+  },
+  "ai": {
+    "riskAnalysis": "Falanqaynta Khatarta AI",
+    "riskAnalysisDesc": "AI waxay sheegtaa",
+    "pricePrediction": "Saadaasha Qiimaha AI",
+    "pricePredictionDesc": "AI waxay saadaalisaa",
+    "budgetRisk": "Khatarta Miisaaniyadda",
+    "weatherRisk": "Khatarta Cimilada",
+    "materialRisk": "Khatarta Qalabka",
+    "delayRisk": "Khatarta Dib u dhaca",
+    "cashFlowRisk": "Khatarta Lacagta"
+  },
+  "reports": {
+    "title": "Warbixinnada",
+    "estimateReport": "Warbixinta Qiimaynta",
+    "boq": "BOQ",
+    "materialSchedule": "Jadwalka Qalabka",
+    "labourSchedule": "Jadwalka Shaqaalaha",
+    "cashFlow": "Socodka Lacagta",
+    "projectSummary": "Soo koobida Mashruuca",
+    "exportPdf": "PDF",
+    "exportExcel": "Excel",
+    "exportCsv": "CSV",
+    "print": "Daabac"
+  },
+  "admin": {
+    "title": "Guddiga Maamulka",
+    "projects": "Mashaariicda",
+    "users": "Isticmaalayaasha",
+    "companies": "Shirkadaha",
+    "materialPrices": "Qiimaha Qalabka",
+    "labourRates": "Qiimaha Shaqaalaha",
+    "equipment": "Qalabka",
+    "taxes": "Canshuuraha",
+    "currencies": "Lacagaha",
+    "aiSettings": "Dejinta AI",
+    "backups": "Kaydinta"
+  },
+  "project": {
+    "new": "Mashruuc Cusub",
+    "name": "Magaca Mashruuca",
+    "client": "Macmiilka",
+    "engineer": "Injineerka",
+    "location": "Goobta",
+    "dimensions": "Cabbirrada",
+    "length": "Dhererka (m)",
+    "width": "Ballaca (m)",
+    "floors": "Dabaqyada",
+    "calculate": "Xisaabi Qiimaynta",
+    "grandTotal": "Wadarta Guud"
+  },
+  "common": {
+    "save": "Kaydi",
+    "cancel": "Jooji",
+    "export": "Dhoofin",
+    "delete": "Tirtir",
+    "edit": "Wax ka beddel",
+    "view": "Eeg",
+    "loading": "Waa la rarayaa...",
+    "week": "Toddobaadka"
+  }
+}

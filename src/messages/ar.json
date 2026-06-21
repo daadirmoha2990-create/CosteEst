@@ -1,0 +1,98 @@
+{
+  "app": {
+    "name": "CosteEst",
+    "tagline": "تقدير تكلفة البناء — من الحفر حتى الإنجاز"
+  },
+  "nav": {
+    "dashboard": "لوحة التحكم",
+    "projects": "المشاريع",
+    "estimates": "التقديرات",
+    "reports": "التقارير",
+    "ai": "تحليل AI",
+    "admin": "الإدارة",
+    "settings": "الإعدادات",
+    "search": "بحث..."
+  },
+  "phases": {
+    "foundation": "الأساسات",
+    "columns": "الأعمدة",
+    "beams": "العوارض",
+    "slab": "البلاطة",
+    "walls": "الجدران",
+    "roof": "السقف",
+    "plaster": "التلبيس",
+    "electrical": "الكهرباء",
+    "painting": "الدهان",
+    "flooring": "الأرضيات",
+    "finishing": "التشطيبات"
+  },
+  "dashboard": {
+    "welcome": "مرحباً بعودتك",
+    "activeProjects": "المشاريع النشطة",
+    "totalEstimate": "إجمالي التقدير",
+    "thisMonth": "هذا الشهر",
+    "recentProjects": "المشاريع الأخيرة",
+    "constructionTimeline": "جدول البناء",
+    "quickEstimate": "تقدير سريع"
+  },
+  "ai": {
+    "riskAnalysis": "تحليل المخاطر AI",
+    "riskAnalysisDesc": "AI يحدد",
+    "pricePrediction": "توقع الأسعار AI",
+    "pricePredictionDesc": "AI يتنبأ",
+    "budgetRisk": "مخاطر الميزانية",
+    "weatherRisk": "مخاطر الطقس",
+    "materialRisk": "مخاطر المواد",
+    "delayRisk": "مخاطر التأخير",
+    "cashFlowRisk": "مخاطر التدفق النقدي"
+  },
+  "reports": {
+    "title": "التقارير",
+    "estimateReport": "تقرير التقدير",
+    "boq": "جدول الكميات",
+    "materialSchedule": "جدول المواد",
+    "labourSchedule": "جدول العمالة",
+    "cashFlow": "التدفق النقدي",
+    "projectSummary": "ملخص المشروع",
+    "exportPdf": "PDF",
+    "exportExcel": "Excel",
+    "exportCsv": "CSV",
+    "print": "طباعة"
+  },
+  "admin": {
+    "title": "لوحة الإدارة",
+    "projects": "المشاريع",
+    "users": "المستخدمون",
+    "companies": "الشركات",
+    "materialPrices": "أسعار المواد",
+    "labourRates": "أسعار العمالة",
+    "equipment": "المعدات",
+    "taxes": "الضرائب",
+    "currencies": "العملات",
+    "aiSettings": "إعدادات AI",
+    "backups": "النسخ الاحتياطي"
+  },
+  "project": {
+    "new": "مشروع جديد",
+    "name": "اسم المشروع",
+    "client": "العميل",
+    "engineer": "المهندس",
+    "location": "الموقع",
+    "dimensions": "الأبعاد",
+    "length": "الطول (م)",
+    "width": "العرض (م)",
+    "floors": "الطوابق",
+    "calculate": "احسب التقدير",
+    "grandTotal": "الإجمالي الكلي"
+  },
+  "common": {
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "export": "تصدير",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "view": "عرض",
+    "loading": "جاري التحميل...",
+    "week": "الأسبوع"
+  }
+}

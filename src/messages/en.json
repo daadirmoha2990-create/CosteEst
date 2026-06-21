@@ -1,0 +1,98 @@
+{
+  "app": {
+    "name": "CosteEst",
+    "tagline": "Construction Cost Estimation — From excavation to completion"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "projects": "Projects",
+    "estimates": "Estimates",
+    "reports": "Reports",
+    "ai": "AI Analysis",
+    "admin": "Admin",
+    "settings": "Settings",
+    "search": "Search..."
+  },
+  "phases": {
+    "foundation": "Foundation",
+    "columns": "Columns",
+    "beams": "Beams",
+    "slab": "Slab",
+    "walls": "Walls",
+    "roof": "Roof",
+    "plaster": "Plaster",
+    "electrical": "Electrical",
+    "painting": "Painting",
+    "flooring": "Flooring",
+    "finishing": "Finishing"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "activeProjects": "Active Projects",
+    "totalEstimate": "Total Estimate",
+    "thisMonth": "This Month",
+    "recentProjects": "Recent Projects",
+    "constructionTimeline": "Construction Timeline",
+    "quickEstimate": "Quick Estimate"
+  },
+  "ai": {
+    "riskAnalysis": "AI Risk Analysis",
+    "riskAnalysisDesc": "AI identifies",
+    "pricePrediction": "AI Price Prediction",
+    "pricePredictionDesc": "AI predicts",
+    "budgetRisk": "Budget Risk",
+    "weatherRisk": "Weather Risk",
+    "materialRisk": "Material Risk",
+    "delayRisk": "Delay Risk",
+    "cashFlowRisk": "Cash Flow Risk"
+  },
+  "reports": {
+    "title": "Reports",
+    "estimateReport": "Estimate Report",
+    "boq": "BOQ",
+    "materialSchedule": "Material Schedule",
+    "labourSchedule": "Labour Schedule",
+    "cashFlow": "Cash Flow",
+    "projectSummary": "Project Summary",
+    "exportPdf": "PDF",
+    "exportExcel": "Excel",
+    "exportCsv": "CSV",
+    "print": "Print"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "projects": "Projects",
+    "users": "Users",
+    "companies": "Companies",
+    "materialPrices": "Material Prices",
+    "labourRates": "Labour Rates",
+    "equipment": "Equipment",
+    "taxes": "Taxes",
+    "currencies": "Currencies",
+    "aiSettings": "AI Settings",
+    "backups": "Backups"
+  },
+  "project": {
+    "new": "New Project",
+    "name": "Project Name",
+    "client": "Client",
+    "engineer": "Engineer",
+    "location": "Location",
+    "dimensions": "Dimensions",
+    "length": "Length (m)",
+    "width": "Width (m)",
+    "floors": "Floors",
+    "calculate": "Calculate Estimate",
+    "grandTotal": "Grand Total"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "export": "Export",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "loading": "Loading...",
+    "week": "Week"
+  }
+}
